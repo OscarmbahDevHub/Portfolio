@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oscar Mbah | Full-Stack Web Developer</title>
-    <meta name="description" content="Portfolio of Oscar Mbah, a full-stack web developer building clean, fast, responsive websites and web apps.">
+    <title>Oscar Mbah | Junior Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Oscar Mbah, a junior full-stack developer (React, TypeScript, Node.js). Live projects include Taskloom, a multi-tenant SaaS with Stripe billing, BizTrack and ShopMate.">
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Oscar Mbah | Full-Stack Web Developer">
-    <meta property="og:description" content="Full-stack developer building clean, responsive websites and web apps. See BizTrack, ShopMate, and more.">
+    <meta property="og:title" content="Oscar Mbah | Junior Full-Stack Developer">
+    <meta property="og:description" content="Junior full-stack developer building tested, deployed web apps. See Taskloom (multi-tenant SaaS), BizTrack and ShopMate.">
     <meta property="og:url" content="https://oscarmbahdevhub.github.io/Portfolio/">
     <meta property="og:image" content="https://oscarmbahdevhub.github.io/Portfolio/portfolio.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Oscar Mbah | Full-Stack Web Developer">
-    <meta name="twitter:description" content="Full-stack developer building clean, responsive websites and web apps. See BizTrack, ShopMate, and more.">
+    <meta name="twitter:title" content="Oscar Mbah | Junior Full-Stack Developer">
+    <meta name="twitter:description" content="Junior full-stack developer building tested, deployed web apps. See Taskloom (multi-tenant SaaS), BizTrack and ShopMate.">
     <meta name="twitter:image" content="https://oscarmbahdevhub.github.io/Portfolio/portfolio.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,9 +40,9 @@
 
         <section id="home" class="hero">
             <div class="hero-text">
-                <h1>I build clean, responsive websites.</h1>
+                <h1>I build full-stack web apps that work for real businesses.</h1>
                 <p class="typed-line">I work with <span id="typed"></span><span class="cursor" aria-hidden="true">|</span></p>
-                <p>I'm Oscar, a full-stack developer and Business Administration student. I combine business thinking with code to build sites and web apps that are useful, not just pretty.</p>
+                <p>I'm Oscar, a junior full-stack developer and Business Administration student. I've built and deployed three full-stack apps, including a multi-tenant SaaS with role-based access, Stripe billing, and automated tests.</p>
                 <div class="actions">
                     <a class="btn primary" href="#projects">View my work</a>
                     <a class="btn" href="#contact">Contact me</a>
@@ -50,7 +50,7 @@
             </div>
             <pre class="code-card" aria-label="Summary of Oscar's profile"><code><span class="k">const</span> oscar = {
   role: <span class="s">"Full-Stack Developer"</span>,
-  stack: [<span class="s">"React"</span>, <span class="s">"TypeScript"</span>, <span class="s">"Node.js"</span>, <span class="s">"MongoDB"</span>],
+  stack: [<span class="s">"React"</span>, <span class="s">"TypeScript"</span>, <span class="s">"Node.js"</span>, <span class="s">"PostgreSQL"</span>, <span class="s">"MongoDB"</span>],
   openToWork: <span class="k">true</span>,
   remote: <span class="k">true</span>,
 };</code></pre>
@@ -60,25 +60,36 @@
             <h2>About me</h2>
             <p>I started with HTML and CSS and fell in love with turning an idea into something people can open on their phone. Every project since has taught me something new about how the web really works.</p>
             <p>I'm studying Business Administration and Management, and it gives me a different lens on development. Before I write a line of code, I ask who the website is for, what it needs to achieve, and whether it will earn its place for the person who owns it.</p>
-            <p>Today I'm growing across the full stack with JavaScript, TypeScript, React, Node.js, and MongoDB, so I can take a product from first sketch to working database.</p>
-            <p>I'm open to remote and international opportunities, freelance and full-time, on frontend or backend work. If you have something in mind, get in touch.</p>
+            <p>Today I build across the full stack with JavaScript, TypeScript, React, Node.js, PostgreSQL, and MongoDB. My latest project, Taskloom, is a multi-tenant SaaS: I designed the database, the permission checks on every API route, the Stripe billing, and the tests, then deployed it. I'm looking for a junior role where I can keep learning from a team and ship real features.</p>
+            <p>I'm open to remote and international opportunities, full-time or contract, on frontend or backend work. If you have something in mind, get in touch.</p>
         </section>
 
         <section id="skills">
             <h2>Skills</h2>
             <h3>Frontend</h3>
             <div class="tags big">
-                <span>HTML5</span><span>CSS3</span><span>Flexbox</span><span>CSS Grid</span><span>Responsive design</span><span>JavaScript</span><span>TypeScript</span><span>React</span>
+                <span>HTML5</span><span>CSS3</span><span>Flexbox</span><span>CSS Grid</span><span>Responsive design</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>React Router</span>
             </div>
             <h3>Backend and tools</h3>
             <div class="tags big">
-                <span>Node.js</span><span>Express</span><span>MongoDB</span><span>REST APIs</span><span>Authentication</span><span>Testing with Jest</span><span>Git and GitHub</span><span>Vercel</span><span>Render</span>
+                <span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>MongoDB</span><span>REST APIs</span><span>Authentication (JWT)</span><span>Role-based access</span><span>Stripe payments</span><span>Testing with Jest and Supertest</span><span>Git and GitHub</span><span>Vercel</span><span>Render</span><span>Neon</span>
             </div>
         </section>
 
         <section id="projects">
             <h2>Projects</h2>
             <div class="projects-container">
+
+                <article class="project">
+                    <img class="shot" src="taskloom.png" alt="Taskloom overview dashboard with projects, tasks and revenue" width="1280" height="720" loading="lazy">
+                    <h3>Taskloom multi-tenant project tracker</h3>
+                    <p>A SaaS app where every company gets its own isolated workspace. Admins, members, and viewers have different permissions on every API route, and single-use invite links bring teammates in. It has a task board, client and revenue tracking, analytics, a calendar, automation rules, and Free and Pro plans through Stripe Checkout and webhooks. 33 automated tests cover permissions, invitations, plan limits, and automations. Click "Try the demo" on the login page to explore.</p>
+                    <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>PostgreSQL</span><span>Stripe</span><span>Authentication</span><span>Jest</span><span>Vercel</span></div>
+                    <div class="links">
+                        <a href="https://taskloom-henna.vercel.app" target="_blank" rel="noopener noreferrer">Live demo</a>
+                        <a href="https://github.com/OscarmbahDevHub/taskloom" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </div>
+                </article>
 
                 <article class="project">
                     <img class="shot" src="shopmate.png" alt="ShopMate storefront showing product categories" width="1280" height="720" loading="lazy">
