@@ -69,10 +69,10 @@ if ('IntersectionObserver' in window) {
 }
 
 /* Typing effect */
-const words = ['React', 'Node.js', 'MongoDB', 'clean, responsive design'];
+const words = ['React', 'Next.js', 'TypeScript', 'Node.js', 'PostgreSQL', 'MongoDB', 'Supabase', 'payment integrations', 'AI APIs', 'clean, responsive design'];
 const typed = document.getElementById('typed');
 if (reduceMotion) {
-    typed.textContent = 'React, Node.js, and MongoDB';
+    typed.textContent = 'React, Next.js, and Node.js';
 } else {
     let w = 0, c = 0, deleting = false;
     function tick() {
